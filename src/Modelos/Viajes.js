@@ -52,7 +52,7 @@ module.exports = function(sequelize, DataTypes) {
   }, {
     sequelize,
     tableName: 'Viajes',
-    schema: 'Tc',
+    schema: 'Op',
     timestamps: false,
     indexes: [
       {

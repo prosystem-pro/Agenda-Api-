@@ -48,7 +48,7 @@ module.exports = function(sequelize, DataTypes) {
   }, {
     sequelize,
     tableName: 'Mantenimiento',
-    schema: 'Tc',
+    schema: 'Op',
     timestamps: false,
     indexes: [
       {
